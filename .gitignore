@@ -1,0 +1,10 @@
+# Ma'lumot fayllari (katta, alohida yuklab olinadi)
+data/*
+!data/README.md
+
+# Python / Jupyter
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.pkl
