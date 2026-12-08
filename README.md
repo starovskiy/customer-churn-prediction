@@ -88,20 +88,3 @@ pip install -r requirements.txt
 jupyter notebook notebooks/churn_prediction.ipynb
 ```
 
-## 📁 Tuzilma
-```
-├── notebooks/
-│   └── churn_prediction.ipynb   # to'liq tahlil: EDA → tozalash → features → model
-├── data/
-│   └── README.md                # datasetni yuklab olish yo'riqnomasi
-├── images/                      # README grafiklari
-├── requirements.txt
-└── README.md
-```
-
-## 🛣️ Keyingi qadamlar
-- [ ] Gradient boosting (HistGradientBoosting / LightGBM)
-- [ ] Hyperparameter tuning (GridSearchCV / Optuna)
-- [ ] Classification threshold'ni biznes maqsadiga moslash
-- [ ] Bir nechta cutoff bilan vaqtga asoslangan validatsiya
-- [ ] SHAP bilan model tushuntirish
